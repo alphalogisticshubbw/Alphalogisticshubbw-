@@ -1,0 +1,17 @@
+how-it-works.htmlhow-it-works.htmlservices.htmladmin.htmlindex.htmlcontact.htmlalpha-logistics-hub/
+│
+├─ index.html           # Homepage
+├─ services.html        # Services page
+├─ how-it-works.html    # How it works
+├─ signup.html          # Client/Transporter signup
+├─ contact.html         # Contact page
+├─ admin.html           # Admin panel placeholder
+│
+├─ css/
+│   └─ style.css        # Main CSS
+│
+├─ js/
+│   └─ script.js        # JS for interactive features
+│
+└─ images/
+    └─ logo.png         # Company logosignup.html
